@@ -1,0 +1,5 @@
+db-primary.example.com
+web-01.example.com
+db-replica.example.com
+cache-01.example.com
+db-backup.example.com
